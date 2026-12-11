@@ -1,0 +1,42 @@
+{
+	"lock": false,
+	"name": "@li/zod-lenient-parse",
+	"version": "0.0.0",
+	"exports": {
+		".": "./src/mod.ts"
+	},
+	"tasks": {},
+	"imports": {
+		"@std/assert": "jsr:@std/assert@^1.0.19",
+		"zod": "npm:zod@^4.6.7"
+	},
+	"fmt": {
+		"semiColons": false,
+		"useTabs": true,
+		"lineWidth": 120,
+		"indentWidth": 4,
+		"singleQuote": true,
+		"proseWrap": "preserve",
+		"exclude": []
+	},
+	"compilerOptions": {
+		"strict": true,
+		"useUnknownInCatchVariables": true,
+		"lib": [
+			"deno.window",
+			"deno.unstable",
+			"dom",
+			"dom.iterable"
+		]
+	},
+	"lint": {
+		"exclude": [],
+		"rules": {
+			"tags": ["recommended"],
+			"exclude": ["no-window", "no-window-prefix"],
+			"include": ["no-console"]
+		}
+	},
+	"exclude": [],
+	"license": "MIT"
+}
